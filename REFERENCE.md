@@ -119,6 +119,11 @@ uv run download_posteriors.py --models dtd_vitb16_ivon   # one model
 uv run download_posteriors.py --models all               # every model, about 19 GB
 ```
 
+Three repositories are gated because of the terms of their data or base network: `cvp-medical-ivon` (ISIC 2019:
+CC BY-NC 4.0), `cvp-imagenet-resnet50-ivon` (ImageNet: non-commercial research) and `cvp-llama2-lora` (the Llama 2
+Community License). Accept the terms on the repository's Hugging Face page, then log in with `hf auth login` before
+you download these models.
+
 The posteriors of the BEiT-3 NLVR2 model and the Llama-2 models go into the folders of their own code bases (see
 [Layout](#layout)). The Llama-2 models also need the base network `meta-llama/Llama-2-7b-hf`, which you download from
 Hugging Face after you accept its license. The EyePACS posterior (`eyepacs_vitb16_ivon`) is not released, because the
