@@ -1,0 +1,47 @@
+{
+ "info": {
+  "counter": "op_cost.OpCostMode",
+  "transc_weight": 1,
+  "rng_weight": 1,
+  "flop_batch": 1,
+  "seed": 0
+ },
+ "rows": [
+  {
+   "cell": "cifar100_vits4_map",
+   "matmul_gflops": 2.840687616,
+   "elementwise_gflops": 0.01130532,
+   "transcendental_g": 0.00150228,
+   "rng_g": 0.0,
+   "total_gflops": 2.853495216,
+   "gbytes": 0.141455016
+  },
+  {
+   "cell": "cifar100_vits4_loramerged",
+   "matmul_gflops": 2.840687616,
+   "elementwise_gflops": 0.01130532,
+   "transcendental_g": 0.00150228,
+   "rng_g": 0.0,
+   "total_gflops": 2.853495216,
+   "gbytes": 0.141455016
+  },
+  {
+   "cell": "cifar100_vits4_cvp",
+   "matmul_gflops": 7.482765312,
+   "elementwise_gflops": 0.174437878,
+   "transcendental_g": 0.013584877,
+   "rng_g": 0.0001,
+   "total_gflops": 7.670888067,
+   "gbytes": 2.169623576
+  },
+  {
+   "cell": "cifar100_vits4_stream",
+   "matmul_gflops": 7.482765312,
+   "elementwise_gflops": 0.077561283,
+   "transcendental_g": 0.003900263,
+   "rng_g": 0.0,
+   "total_gflops": 7.564226858,
+   "gbytes": 1.085483196
+  }
+ ]
+}
